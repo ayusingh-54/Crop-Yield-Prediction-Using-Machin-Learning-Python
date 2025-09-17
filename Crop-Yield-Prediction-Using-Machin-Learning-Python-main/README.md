@@ -185,8 +185,7 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 **Ayush Singh**
 
 - GitHub: [@ayusingh-54](https://github.com/ayusingh-54)
-- Email: ayush.singh@example.com
-
+- Email: ayusingh693@gmail.com
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
